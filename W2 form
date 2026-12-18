@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guidance for U.S. workers seeking a copy of an existing W-2 wage and tax statement.">
+  <title>W-2 Copy Help | Document Assistance</title>
+  <style>
+    :root { --navy:#10243a; --blue:#1769aa; --pale:#eef5fb; --ink:#1d2935; --muted:#5c6b78; --line:#dce5ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); line-height:1.6; background:#fff; }
+    header { background:var(--navy); color:#fff; padding:20px 6%; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .brand { font-weight:800; letter-spacing:.3px; font-size:1.15rem; }
+    nav a { color:#fff; text-decoration:none; margin-left:18px; font-size:.95rem; }
+    .hero { background:linear-gradient(120deg,#eef5fb,#fff); padding:76px 6% 68px; }
+    .wrap { max-width:1080px; margin:auto; }
+    .tag { color:var(--blue); font-weight:700; text-transform:uppercase; letter-spacing:1.2px; font-size:.78rem; }
+    h1 { color:var(--navy); font-size:clamp(2.2rem,5vw,3.7rem); line-height:1.08; max-width:720px; margin:14px 0; }
+    .hero p { max-width:650px; color:var(--muted); font-size:1.1rem; }
+    .btn { display:inline-block; background:var(--blue); color:#fff; padding:13px 20px; border-radius:8px; text-decoration:none; font-weight:700; margin-top:12px; }
+    section { padding:58px 6%; }
+    h2 { color:var(--navy); font-size:2rem; margin:0 0 12px; }
+    .intro { color:var(--muted); max-width:700px; margin-top:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:28px; }
+    .card { border:1px solid var(--line); border-radius:12px; padding:22px; background:#fff; }
+    .number { color:var(--blue); font-weight:800; font-size:1.3rem; }
+    .notice { background:var(--pale); border-left:4px solid var(--blue); padding:18px 20px; border-radius:8px; margin-top:24px; }
+    .notice strong { color:var(--navy); }
+    .contact { background:var(--navy); color:#fff; }
+    .contact h2 { color:#fff; }
+    .contact p { color:#d8e4ee; max-width:680px; }
+    .contact a { color:#fff; }
+    footer { background:#0a1928; color:#c7d2dc; padding:22px 6%; font-size:.88rem; }
+    @media(max-width:600px) { header { align-items:flex-start; } nav a { margin:0 12px 0 0; } .hero { padding-top:54px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">W-2 COPY HELP</div>
+    <nav aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#faq">Important info</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div class="tag">W-2 document guidance</div>
+        <h1>Need a copy of your W-2?</h1>
+        <p>Get clear guidance on how to request an official copy of an existing Form W-2 from your employer or payroll provider.</p>
+        <a class="btn" href="#how">See how it works</a>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How we can help</h2>
+        <p class="intro">We provide general guidance to help workers find the right place to request their own existing wage and tax statement.</p>
+        <div class="grid">
+          <div class="card"><div class="number">01</div><h3>Identify the issuer</h3><p>Work out which employer or payroll provider issued your original W-2.</p></div>
+          <div class="card"><div class="number">02</div><h3>Find the right contact</h3><p>Get guidance on contacting the employer's HR or payroll department or checking its employee portal.</p></div>
+          <div class="card"><div class="number">03</div><h3>Request your copy</h3><p>Follow the issuer's official process to obtain a replacement copy of your existing form.</p></div>
+        </div>
+        <div class="notice"><strong>Please note:</strong> We do not create, alter, sell, or issue W-2 forms. Only the employer or an authorized payroll provider can issue an official W-2.</div>
+      </div>
+    </section>
+
+    <section id="faq" style="background:#f8fafc">
+      <div class="wrap">
+        <h2>Important information</h2>
+        <div class="grid">
+          <div class="card"><h3>Who issues a W-2?</h3><p>Your employer is responsible for providing your Form W-2. Contact the employer's payroll or HR team if you need another copy.</p></div>
+          <div class="card"><h3>Can the IRS help?</h3><p>You may be able to obtain a wage and income transcript from the IRS. A transcript is not the same as an official replacement W-2.</p></div>
+          <div class="card"><h3>Keep your information safe</h3><p>Never send your Social Security number, tax-account password, bank details, or identity documents through this website or an ordinary message.</p></div>
+        </div>
+        <p class="intro" style="margin-top:22px">Official information: <a href="https://www.irs.gov/forms-pubs/about-form-w-2" target="_blank" rel="noopener">IRS — About Form W-2</a> · <a href="https://www.irs.gov/individuals/get-transcript" target="_blank" rel="noopener">IRS — Get Transcript</a></p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>For general questions about finding the correct employer or payroll contact, reach out using your preferred business contact method.</p>
+        <p><strong>Email:</strong> replace-this-with-your-business-email@example.com</p>
+        <p><strong>Business name:</strong> W-2 Copy Help</p>
+        <p style="font-size:.9rem">Replace the sample contact details before publishing. Do not add a form that asks visitors for Social Security numbers or tax-account credentials.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 W-2 Copy Help. Independent document-guidance service; not affiliated with or endorsed by the IRS or any employer.</div>
+  </footer>
+</body>
+</html>
